@@ -1,0 +1,55 @@
+:root {
+  /* === Colour palette - Panisse commercial refresh === */
+  --color-ink:       #1C1C1C;
+  --color-muted:     #6B6560;
+  --color-paper:     #F7F5F2;
+  --color-white:     #FFFFFF;
+  --color-line:      #E5E0DB;
+  --color-line-light:#F0EDE9;
+
+  /* Brand accents */
+  --color-terracotta:  #C87A6E;
+  --color-terracotta-dark: #B06558;
+  --color-terracotta-light: #F0E0DC;
+  --color-teal:        #2D5F6E;
+  --color-teal-dark:   #1E404C;
+  --color-teal-light:  #E8F0F2;
+  --color-sand:        #EBE5DC;
+  --color-sand-dark:   #C4B8A8;
+
+  /* Trust & status */
+  --color-success:   #2E7D5E;
+  --color-warning:   #D4A017;
+  --color-error:     #C84E4E;
+
+  /* Utility */
+  --shadow-sm:   0 2px 8px rgba(0,0,0,.06);
+  --shadow-md:   0 6px 24px rgba(0,0,0,.10);
+  --shadow-lg:   0 16px 48px rgba(0,0,0,.12);
+  --shadow-xl:   0 24px 72px rgba(0,0,0,.14);
+
+  /* Typography */
+  --font-sans:   "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display:"Inter", system-ui, sans-serif;
+
+  /* Layout */
+  --container:   1240px;
+  --container-narrow: 880px;
+  --space-section: clamp(60px, 8vw, 110px);
+
+  /* Misc */
+  --radius:      0;
+  --radius-sm:   6px;
+  --radius-md:   12px;
+  --transition:  240ms ease;
+}
+
+/* Dark theme (for sections over dark bg) */
+:root .theme-dark {
+  --color-ink:       #FFFFFF;
+  --color-muted:     rgba(255,255,255,.65);
+  --color-paper:     #1C1C1C;
+  --color-white:     #1C1C1C;
+  --color-line:      rgba(255,255,255,.15);
+  --color-line-light: rgba(255,255,255,.08);
+}

@@ -1,0 +1,16 @@
+{
+  "project": "Panisse Óptica Premium",
+  "version": "v5-optimized",
+  "changes": [
+    "Home conversion/SEO/accessibility refresh",
+    "112 product looks optimized to WebP",
+    "WhatsApp static booking flow",
+    "Legal placeholder pages",
+    "robots.txt and sitemap.xml"
+  ],
+  "assets": {
+    "products_webp": 112,
+    "products_webp_size_mb": 1.48,
+    "local_webp_size_mb": 0.48
+  }
+}

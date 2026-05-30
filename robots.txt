@@ -1,0 +1,32 @@
+# Panisse Óptica Lugo - robots.txt
+# https://panisse.es/
+
+User-agent: *
+Disallow: /assets/brand/
+Disallow: /assets/products-webp/
+
+# Allow everything else
+Allow: /
+
+# Sitemap
+Sitemap: https://panisse.es/sitemap.xml
+
+# Crawl-delay for polite bots
+Crawl-delay: 5
+
+# Google-specific: allow image indexing
+User-agent: Googlebot-Image
+Allow: /assets/
+
+User-agent: Googlebot-Video
+Disallow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+Sitemap: https://panisse.es/sitemap.xml
+
+# Yandex
+User-agent: Yandex
+Allow: /
+Sitemap: https://panisse.es/sitemap.xml
