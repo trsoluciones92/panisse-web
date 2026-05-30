@@ -1,32 +1,36 @@
 :root {
-  /* === Colour palette - Panisse commercial refresh === */
+  /* === Colour palette - Panisse premium refresh === */
   --color-ink:       #1C1C1C;
   --color-muted:     #6B6560;
+  --color-muted-light: #8A8580;
   --color-paper:     #F7F5F2;
   --color-white:     #FFFFFF;
   --color-line:      #E5E0DB;
   --color-line-light:#F0EDE9;
 
   /* Brand accents */
-  --color-terracotta:  #C87A6E;
-  --color-terracotta-dark: #B06558;
+  --color-terracotta:    #C87A6E;
+  --color-terracotta-dark:  #B06558;
+  --color-terracotta-deep:  #8C4D42;
   --color-terracotta-light: #F0E0DC;
-  --color-teal:        #2D5F6E;
-  --color-teal-dark:   #1E404C;
-  --color-teal-light:  #E8F0F2;
-  --color-sand:        #EBE5DC;
-  --color-sand-dark:   #C4B8A8;
+  --color-terracotta-pale:  #F9F0EC;
+  --color-teal:         #2D5F6E;
+  --color-teal-dark:    #1E404C;
+  --color-teal-deep:    #123039;
+  --color-teal-light:   #E8F0F2;
+  --color-sand:         #EBE5DC;
+  --color-sand-dark:    #C4B8A8;
 
   /* Trust & status */
   --color-success:   #2E7D5E;
   --color-warning:   #D4A017;
   --color-error:     #C84E4E;
 
-  /* Utility */
-  --shadow-sm:   0 2px 8px rgba(0,0,0,.06);
-  --shadow-md:   0 6px 24px rgba(0,0,0,.10);
-  --shadow-lg:   0 16px 48px rgba(0,0,0,.12);
-  --shadow-xl:   0 24px 72px rgba(0,0,0,.14);
+  /* Utility - premium multi-layer shadows (Notion-style) */
+  --shadow-sm:   rgba(0,0,0,0.04) 0px 2px 8px, rgba(0,0,0,0.02) 0px 1px 3px;
+  --shadow-md:   rgba(0,0,0,0.04) 0px 4px 18px, rgba(0,0,0,0.027) 0px 2.025px 7.85px, rgba(0,0,0,0.02) 0px 0.8px 2.93px, rgba(0,0,0,0.01) 0px 0.175px 1.04px;
+  --shadow-lg:   rgba(0,0,0,0.03) 0px 6px 24px, rgba(0,0,0,0.04) 0px 4px 18px, rgba(0,0,0,0.027) 0px 2.025px 7.85px, rgba(0,0,0,0.02) 0px 0.8px 2.93px;
+  --shadow-xl:   rgba(0,0,0,0.01) 0px 1px 3px, rgba(0,0,0,0.02) 0px 3px 7px, rgba(0,0,0,0.02) 0px 7px 15px, rgba(0,0,0,0.04) 0px 14px 28px, rgba(0,0,0,0.05) 0px 23px 52px;
 
   /* Typography */
   --font-sans:   "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -34,22 +38,31 @@
 
   /* Layout */
   --container:   1240px;
-  --container-narrow: 880px;
-  --space-section: clamp(60px, 8vw, 110px);
+  --container-narrow: 900px;
+  --space-section: clamp(80px, 10vw, 130px);
+  --space-section-tight: clamp(48px, 6vw, 80px);
 
-  /* Misc */
+  /* Premium radii */
   --radius:      0;
   --radius-sm:   6px;
   --radius-md:   12px;
-  --transition:  240ms ease;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --transition:  300ms cubic-bezier(.25,.46,.45,.94);
+  --transition-slow: 500ms cubic-bezier(.25,.46,.45,.94);
+  --transition-bounce: 300ms cubic-bezier(.34,1.56,.64,1);
 }
 
-/* Dark theme (for sections over dark bg) */
-:root .theme-dark {
-  --color-ink:       #FFFFFF;
-  --color-muted:     rgba(255,255,255,.65);
+/* Dark theme */
+.theme-dark {
+  --color-ink:       rgba(255,255,255,.95);
+  --color-muted:     rgba(255,255,255,.55);
+  --color-muted-light: rgba(255,255,255,.35);
   --color-paper:     #1C1C1C;
   --color-white:     #1C1C1C;
-  --color-line:      rgba(255,255,255,.15);
-  --color-line-light: rgba(255,255,255,.08);
+  --color-line:      rgba(255,255,255,.12);
+  --color-line-light:rgba(255,255,255,.06);
 }

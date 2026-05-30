@@ -487,6 +487,182 @@ img[loading="lazy"].loaded,img[loading="complete"]{opacity:1}
   color:var(--color-muted);
 }
 
+/* ---- Brand Featured Grid (Marcas Destacadas) ---- */
+.brand-featured-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+.brand-featured-card{
+  position:relative;
+  aspect-ratio:16/10;
+  overflow:hidden;
+  border-radius:var(--radius-lg);
+  background:var(--color-sand);
+  display:block;
+}
+.brand-featured-card .bfc-image{
+  position:absolute;inset:0;
+}
+.brand-featured-card .bfc-image img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .6s ease;
+}
+.brand-featured-card:hover .bfc-image img{transform:scale(1.06)}
+.brand-featured-card .bfc-overlay{
+  position:absolute;inset:0;
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:clamp(20px,3vw,36px);
+  background:linear-gradient(to top,rgba(0,0,0,.75) 0%,rgba(0,0,0,.25) 50%,transparent 70%);
+  z-index:2;
+}
+.brand-featured-card .bfc-label{
+  display:inline-block;
+  font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--color-terracotta-light);
+  margin-bottom:6px;
+}
+.brand-featured-card .bfc-overlay h3{
+  font-size:clamp(20px,2.4vw,30px);
+  font-weight:700;
+  color:var(--color-white);
+  line-height:1.1;
+  letter-spacing:-.5px;
+}
+.brand-featured-card .bfc-overlay p{
+  font-size:13px;
+  color:rgba(255,255,255,.75);
+  margin-top:6px;
+  max-width:420px;
+  line-height:1.5;
+}
+.brand-featured-card .bfc-link{
+  display:inline-flex;
+  align-items:center;
+  margin-top:12px;
+  font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--color-white);
+  gap:6px;
+  transition:gap var(--transition);
+}
+.brand-featured-card .bfc-link::after{
+  content:"→";
+  font-size:14px;
+  transition:transform var(--transition);
+}
+.brand-featured-card:hover .bfc-link{gap:10px}
+
+/* ---- Reviews / Testimonials ---- */
+.reviews-grid{
+  display:grid;
+  grid-template-columns:1fr 2fr;
+  gap:clamp(32px,5vw,64px);
+  align-items:center;
+}
+.reviews-hero{
+  text-align:center;
+}
+.reviews-rating-large{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:8px;
+}
+.reviews-rating-large .rrating{
+  font-size:72px;
+  font-weight:700;
+  line-height:1;
+  color:var(--color-ink);
+  letter-spacing:-2px;
+}
+.reviews-rating-large .rstars{
+  display:flex;
+  gap:4px;
+}
+.reviews-rating-large .rcount{
+  font-size:13px;
+  color:var(--color-muted);
+  font-weight:500;
+}
+.reviews-cards{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+.review-card{
+  background:var(--color-paper);
+  border-radius:var(--radius-md);
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  transition:box-shadow var(--transition),transform var(--transition);
+}
+.review-card:hover{
+  box-shadow:var(--shadow-sm);
+  transform:translateY(-2px);
+}
+.review-card:last-child:nth-child(odd){
+  grid-column:1/-1;
+  max-width:calc(50% - 8px);
+  margin:0 auto;
+}
+.review-card .rc-stars{
+  display:flex;
+  gap:3px;
+}
+.review-card blockquote{margin:0}
+.review-card blockquote p{
+  font-size:14px;
+  line-height:1.7;
+  color:var(--color-muted);
+  font-style:italic;
+}
+.review-card cite{
+  font-style:normal;
+  font-size:13px;
+  font-weight:600;
+  color:var(--color-ink);
+}
+
+/* ---- Revisión Visual Gratuita Callout ---- */
+.revision-callout{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:clamp(32px,6vw,64px);
+  align-items:center;
+}
+.revision-callout .rc-right{
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+}
+.revision-callout .rc-right img{
+  width:100%;
+  height:460px;
+  object-fit:cover;
+}
+.revision-points{
+  display:grid;
+  gap:16px;
+  margin-top:24px;
+  padding:0;
+}
+.revision-points li{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  font-size:14px;
+  line-height:1.5;
+  list-style:none;
+}
+.revision-points li svg{
+  flex-shrink:0;
+  margin-top:2px;
+}
+.revision-points li strong{
+  color:var(--color-ink);
+}
+
 /* ---- Cookie Consent Banner ---- */
 .cookie-banner{
   position:fixed;
